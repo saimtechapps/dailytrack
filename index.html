@@ -50,10 +50,7 @@
       color: var(--accent);
       margin-bottom: 12px;
     }
-    .hero p {
-      font-size: 15px;
-      color: var(--sub);
-    }
+    .hero p { font-size: 15px; color: var(--sub); }
     .container {
       max-width: 720px;
       margin: 0 auto;
@@ -85,8 +82,7 @@
       border-bottom: 1px solid var(--border);
     }
     .section-icon {
-      width: 38px;
-      height: 38px;
+      width: 38px; height: 38px;
       border-radius: 10px;
       background: rgba(255,255,255,0.07);
       display: flex;
@@ -107,22 +103,18 @@
       color: var(--sub);
       line-height: 1.8;
     }
-    .section-body ul {
-      margin: 10px 0 0 18px;
-    }
-    .section-body ul li {
-      margin-bottom: 6px;
-    }
+    .section-body ul { margin: 10px 0 0 18px; }
+    .section-body ul li { margin-bottom: 6px; }
     .contact-card {
       background: linear-gradient(135deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.02) 100%);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 28px;
+      padding: 32px 28px;
       text-align: center;
       margin-top: 40px;
     }
     .contact-card h3 {
-      font-size: 17px;
+      font-size: 18px;
       font-weight: 700;
       color: var(--fg);
       margin-bottom: 8px;
@@ -130,20 +122,27 @@
     .contact-card p {
       font-size: 14px;
       color: var(--sub);
-      margin-bottom: 16px;
+      margin-bottom: 20px;
     }
-    .contact-card a {
+    .contact-card a.btn {
       display: inline-block;
       background: var(--fg);
       color: #000;
       text-decoration: none;
       font-weight: 700;
       font-size: 14px;
-      padding: 11px 28px;
+      padding: 12px 32px;
       border-radius: 10px;
       transition: opacity 0.2s;
     }
-    .contact-card a:hover { opacity: 0.85; }
+    .contact-card a.btn:hover { opacity: 0.85; }
+    .contact-card .email {
+      display: block;
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--sub);
+      text-decoration: none;
+    }
     footer {
       text-align: center;
       padding: 24px;
@@ -162,7 +161,7 @@
         --border: rgba(0,0,0,0.07);
       }
       .section-icon { background: rgba(0,0,0,0.05); }
-      .contact-card a { background: #111827; color: #fff; }
+      .contact-card a.btn { background: #111827; color: #fff; }
     }
   </style>
 </head>
@@ -207,7 +206,7 @@
       <div class="section-body">
         Your information is used to:
         <ul>
-          <li>Provide and sync the TaskMaster service across your devices.</li>
+          <li>Provide and sync the DailyTrack service across your devices.</li>
           <li>Send task reminders and local notifications (processed on-device).</li>
           <li>Track your productivity streaks, XP, and rank on the leaderboard.</li>
           <li>Diagnose crashes and fix bugs via Firebase Crashlytics.</li>
@@ -279,7 +278,7 @@
         You have full control over your data:
         <ul>
           <li><strong>Access</strong> — all your data is visible within the app.</li>
-          <li><strong>Delete</strong> — tap Profile → Delete Account to permanently erase all your data from our servers.</li>
+          <li><strong>Delete</strong> — tap Profile → Delete Account to permanently erase all your data.</li>
           <li><strong>Export</strong> — contact us if you need a copy of your data.</li>
           <li><strong>Opt-out</strong> — disable analytics in device settings or by contacting us.</li>
         </ul>
@@ -313,14 +312,15 @@
     <div class="contact-card">
       <h3>Questions or Concerns?</h3>
       <p>We're happy to help with any privacy-related questions.</p>
-      <a href="mailto:support@taskmaster-app.com">support@taskmaster-app.com</a>
+      <a class="btn" href="mailto:saimtech.apps@gmail.com">Send us an Email</a>
+      <a class="email" href="mailto:saimtech.apps@gmail.com">saimtech.apps@gmail.com</a>
     </div>
 
   </div>
 
   <footer>
     &copy; 2025 DailyTrack. All rights reserved. &nbsp;·&nbsp;
-    <a href="mailto:support@taskmaster-app.com">Contact</a>
+    <a href="mailto:saimtech.apps@gmail.com">saimtech.apps@gmail.com</a>
   </footer>
 
 </body>
